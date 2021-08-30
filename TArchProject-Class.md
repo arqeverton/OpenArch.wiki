@@ -30,3 +30,15 @@ The important properties to stand out from this class are:
 | Layers | In this property we have a composition with an aggregation of objects, a collection class, in this case Layers. |
 | LayersSet | Here is a set of compositions, see more at TArcLayersSet |
 | GraphicResources | Here the project loads an object that contains all the graphical resources it uses. |
+
+Besides these, we have FIOFile, a very important private variable in this class. It stores an object of the TArchIOStreamFile class, responsible for loading and saving information in a File.
+
+The most important functions are:
+
+| function/procedure | Description  |
+| ---      |:---         |
+| LoadData | Procedure that loads data from the .oap file |
+| ChangeState | This function serves to transmit information by generic TArchMessage structure.This information must be organized in the following order: <br>Parameter 0 = TArchProjectState - That indicates change of the states.<br> Parameter 1 = TArchElementType - that indicates the element processed.<br> Parameter 2 = TArchContextInfo - Containing information about the viewer |
+| CreateBuilding | Procedure that creates the virtual buildings that the project will work on. |
+| SetEnabledStory | This procedure configures the Pavement that will be active (available for work) in the project. |
+
