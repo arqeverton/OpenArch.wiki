@@ -24,7 +24,7 @@ The important properties to stand out from this class are:
 | Status   | Indicates the status of the project: Stand By, Select, New Element, Starting Element, Edit Element, Finishing Element; used in building and editing elements in the scene|
 | ElementHandled | This property indicates which element is being manipulated.|
 | Enviroment | Indicates the type of active environment, whether it is 3D, Plan, Section, Elevation and so on. |
-| Building3D | A composition is stored here with an object of the TArcBuilding class, which will represent the Building in 3D |
+| Building3D | A composition is stored here with an object of the [TArchBuilding](https://github.com/arqeverton/OpenArch/wiki/TArchBuilding)class, which will represent the Building in 3D |
 | BuildingPlan | A composition is stored here with an object of the TArcBuilding class, which will represent the Building in Plan |
 | ProjectInfo | In this object we load the project information. see more at TarchProjectInfo |
 | Layers | In this property we have a composition with an aggregation of objects, a collection class, in this case Layers. |
