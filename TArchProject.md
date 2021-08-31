@@ -31,7 +31,7 @@ The important properties to stand out from this class are:
 | LayersSet | Here is a set of compositions, see more at TArcLayersSet |
 | GraphicResources | Here the project loads an object that contains all the graphical resources it uses. |
 
-Besides these, we have FIOFile, a very important private variable in this class. It stores an object of the TArchIOStreamFile class, responsible for loading and saving information in a File.
+Besides these, we have FIOFile, a very important private variable in this class. It stores an object of the [TArchIOStreamFile](https://github.com/arqeverton/OpenArch/wiki/TArchIOStreamFile) class, responsible for loading and saving information in a File.
 
 The most important functions are:
 
