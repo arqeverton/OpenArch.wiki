@@ -17,7 +17,7 @@ The main private variables and properties of this class are:
 | -------  | -------     |
 | Reader | This property receives an Object of the TArcStreamReader class, which operationalizes the functions of reading files. |
 | Writer | This property receives an Object of the TArcStreamWriter class, which operationalizes the file writing functions. |
-| FHeader | This variable receives an Object of the TArcFileHeader class, which loads the basic information from the OpenArch file. |
+| FHeader | This variable receives an Object of the [TArchFileHeader](https://github.com/arqeverton/OpenArch/wiki/TArchFileHeader) class, which loads the basic information from the OpenArch file. |
 
 The main functions and procedures of this class are:
 
