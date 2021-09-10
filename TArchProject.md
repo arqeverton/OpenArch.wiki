@@ -17,7 +17,7 @@ The important properties to stand out from this class are:
 
 | Property | Description  |
 | ---      |:---         |
-| Stories  | This property is a composition with an object of the TArcStories class, which stores the project's reference Stories. |
+| Stories  | This property is a composition with an object of the TArchStories class, which stores the project's reference Stories. |
 | Status   | Indicates the status of the project: Stand By, Select, New Element, Starting Element, Edit Element, Finishing Element; used in building and editing elements in the scene|
 | ElementHandled | This property indicates which element is being manipulated.|
 | Enviroment | Indicates the type of active environment, whether it is 3D, Plan, Section, Elevation and so on. |
