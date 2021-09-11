@@ -20,3 +20,6 @@ In addition to the properties, functions, and procedures that the [TArchStory](h
 
 | function/procedure | Description |
 | --- | --- |
+| AddZeroPoint | This procedure adds a small dot to demarcate the 0,0,0 origin of the system. initially this is like an experiment, maybe the best way is to create a cross and etc, but at first a point is created to guide the tests. |
+| ChangeState | This function changes the state of a Story. we'll see about this function later. |
+| Update | This procedure updates changes between 2D and 3D building. When a change is made in 3D , it triggers this procedure on the other building, causing the Story of the 2D building to become identical to the corresponding Story of the 3D building. |
