@@ -5,7 +5,7 @@ Folders in Project Source:
 * Forms
 * Frames
 * Graphics
-* Project
+* [Project](https://github.com/arqeverton/OpenArch/wiki/Project)
 * Resources
 * Shaders
 * System
