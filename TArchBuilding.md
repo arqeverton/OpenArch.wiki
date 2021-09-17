@@ -2,10 +2,10 @@
 TArchBuilding
 
 `unit:`\
-OpenArchProject.pas 
+[OpenArchProject.pas](https://github.com/arqeverton/OpenArch/blob/main/Source/Project/OpenArchProject.pas) 
 
-`branch:`\
-Project 
+`folder:`\
+[Project](https://github.com/arqeverton/OpenArch/wiki/Project)
 
 ***
 This class descends from a TGLScene class, taking advantage of its entire infrastructure to create a Virtual Building, which will receive the constructive elements.
