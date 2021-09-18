@@ -23,7 +23,7 @@
 
 ### File: [OpenArchTypes.pas](https://github.com/arqeverton/OpenArch/blob/main/Source/Project/OpenArchTypes.pas)
 **classes:**
-* Enumerated Types
+* [Enumerated Types](https://github.com/arqeverton/OpenArch/wiki/Enumerated-Types)
 * TArchEntity
 * TArchVertex
 * TArchConextinfo
