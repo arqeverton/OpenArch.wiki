@@ -8,8 +8,7 @@ TArchDesignerInfo
 [Project](https://github.com/arqeverton/OpenArch/wiki/Project)
 
 ***
-This class stores project site information, it is inserted in an object of [TArchProject](https://github.com/arqeverton/OpenArch/wiki/TArchProject)class.
-
+This class stores information about the project designer.
 Main properties and variables:
 
 | Property | Description  |
