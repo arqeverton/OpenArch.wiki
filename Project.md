@@ -10,7 +10,7 @@
 * [TArchBuildingInfo](https://github.com/arqeverton/OpenArch/wiki/TArchBuildingInfo)
 * [TArchDesignerInfo](https://github.com/arqeverton/OpenArch/wiki/TArchDesignerInfo)
 * [TArchCustomerInfo](https://github.com/arqeverton/OpenArch/wiki/TArchCustomerInfo)
-* TArchProjectInfo
+* [TArchProjectInfo](https://github.com/arqeverton/OpenArch/wiki/TArchProjectInfo)
 #
 
 ### File: [OpenArchStory.pas](https://github.com/arqeverton/OpenArch/blob/main/Source/Project/OpenArchStory.pas)
