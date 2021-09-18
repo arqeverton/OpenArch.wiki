@@ -9,7 +9,7 @@
 * [TArchSiteInfo](https://github.com/arqeverton/OpenArch/wiki/TArchSiteInfo)
 * [TArchBuildingInfo](https://github.com/arqeverton/OpenArch/wiki/TArchBuildingInfo)
 * [TArchDesignerInfo](https://github.com/arqeverton/OpenArch/wiki/TArchDesignerInfo)
-* TArchCustomerInfo
+* [TArchCustomerInfo](https://github.com/arqeverton/OpenArch/wiki/TArchCustomerInfo)
 * TArchProjectInfo
 #
 
