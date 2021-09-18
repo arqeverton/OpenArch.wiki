@@ -7,7 +7,7 @@
 ### File: [OpenArchProjectInfo.pas](https://github.com/arqeverton/OpenArch/blob/main/Source/Project/OpenArchProjectInfo.pas)
 **classes:**
 * [TArchSiteInfo](https://github.com/arqeverton/OpenArch/wiki/TArchSiteInfo)
-* TArchBuildingInfo
+* [TArchBuildingInfo](https://github.com/arqeverton/OpenArch/wiki/TArchBuildingInfo)
 * TArchDesignerInfo
 * TArchCustomerInfo
 * TArchProjectInfo
