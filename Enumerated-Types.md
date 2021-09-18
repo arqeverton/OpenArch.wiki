@@ -19,4 +19,4 @@ Some data types were created to be able to classify events, actions or states in
 | TArchWallState | wsStandBy, wsNewWall, wsEditWall | Indicates the element state |
 | TArchWallRefLinePosition | rlOutiside, rlInside, rlCenter, rlOutsideCore, rlInsideCore, rlCenterCore | Indicates the position of the wall reference line. |
 | TArchVectorArrays | array of array of TVector | TVector is a class of the GLSCene library, that represents a Vector, with x, y, z values. This Type create a Array of Array this class. |
-| TArchBoolArray | array of Boolean | This Class is boolean array type |
+| TArchBoolArray | array of Boolean | This Class is a boolean array type |
